@@ -1,0 +1,25 @@
+{% extends "base/base.html" %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} List {% endblock %}</title>
+</head>
+<body>
+    {% block content %}
+    <div>
+        <table class="table table-strip">
+            {% for pokemon in list_poke %}
+            <tr>
+                <td>{{ pokemon.nombre }}</td>
+                <td>{{ pokemon.tipo }}</td>
+                <td>{{ pokemon.energia }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>    
+    {% endblock %}
+</body>
+</html>

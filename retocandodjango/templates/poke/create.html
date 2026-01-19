@@ -1,0 +1,15 @@
+{% extends "base/base.html" %}
+
+{% block title %} Create Pokemon {% endblock %}
+
+{% block content %}
+    <div>
+        {% if messaje %}
+            <p>{{ messaje }}</p>
+        {% endif %}
+
+        <form method="POST"> {% csrf_token %}
+            {{ form.as_p }} <button type="submit" class="btn btn-success">create</button>
+        </form>
+    </div>
+{% endblock %}
